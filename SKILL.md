@@ -1,5 +1,5 @@
 ---
-name: codebase-systems-audit
+name: ns-codebase-systems-audit
 description: Review or audit a codebase for defects in concurrency, async programming, resilience, state modeling, and domain boundaries. Use for codebase reviews, quality audits, bug hunts, or PR/module reviews that ask about data races, race conditions, lost updates, write skew, dual writes, duplicate processing or side effects, partial updates, unbounded async tasks, cancellation or swallowed errors, retry/backoff/jitter, timeouts, idempotency, fallback, graceful degradation, rate limiting, circuit breakers, backpressure, boolean-flag state machines, invalid states, scattered business logic, domain invariants, or transaction boundaries.
 ---
 
